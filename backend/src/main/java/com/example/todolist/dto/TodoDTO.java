@@ -2,8 +2,8 @@ package com.example.todolist.dto;
 
 import com.example.todolist.entity.Priority;
 import lombok.Data;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.Size;
+import javax.validation.constraints.NotBlank;
+import javax.validation.constraints.Size;
 import java.time.LocalDate;
 
 @Data

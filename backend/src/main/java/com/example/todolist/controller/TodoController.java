@@ -4,7 +4,7 @@ import com.example.todolist.dto.ApiResponse;
 import com.example.todolist.dto.TodoDTO;
 import com.example.todolist.entity.Todo;
 import com.example.todolist.service.TodoService;
-import jakarta.validation.Valid;
+import javax.validation.Valid;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
